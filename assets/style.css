@@ -393,3 +393,7 @@ p, li, dd, dt, h1, h2, h3, a, span, summary { text-wrap: pretty; }
 /* 選ばれる理由：本文の行数が違ってもリンクの高さを揃える */
 .reasons li { display: flex; flex-direction: column; }
 .reasons .text-link { margin-top: auto; align-self: flex-start; }
+/* 選ばれる理由：数字を大きくして見出しの左に並べる（入りきらないときは下へ） */
+.reason-head { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; margin-bottom: 24px; }
+.reasons .num { font-size: 2rem; line-height: 1.25; }
+.reasons h3 { margin: 0; min-width: 0; }
