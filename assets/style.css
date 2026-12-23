@@ -397,3 +397,12 @@ p, li, dd, dt, h1, h2, h3, a, span, summary { text-wrap: pretty; }
 .reason-head { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; margin-bottom: 24px; }
 .reasons .num { font-size: 2rem; line-height: 1.25; }
 .reasons h3 { margin: 0; min-width: 0; }
+/* メニューの下線は文字から8px（押せる高さは48pxのまま） */
+@media (min-width: 1024px) {
+  .gnav a { position: relative; border-bottom: 0; }
+  .gnav a::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% + 0.5em + 8px); height: 3px; }
+  .gnav a:hover::after, .gnav a[aria-current="page"]::after { background: var(--amber-line); }
+}
+@media (max-width: 1023px) {
+  .gnav a { align-items: flex-end; line-height: 1.25; padding-top: 8px; padding-bottom: 6px; }
+}
