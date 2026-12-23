@@ -281,7 +281,6 @@ html:not(.js) .tabs, html:not(.js) .menu-btn { display: none; }
   .js .gnav.is-open { display: block; max-height: calc(100vh - var(--header-h)); overflow-y: auto; }
   .gnav ul { flex-direction: column; gap: 0; }
   .gnav a { border-bottom: 1px solid var(--line); font-size: 1rem; }
-  .gnav a[aria-current="page"] { border-left: 4px solid var(--amber-line); }
   .gnav-contact { display: block; }
   html:not(.js) .header { position: static; }
 }
@@ -405,4 +404,12 @@ p, li, dd, dt, h1, h2, h3, a, span, summary { text-wrap: pretty; }
 }
 @media (max-width: 1023px) {
   .gnav a { align-items: flex-end; line-height: 1.25; padding-top: 8px; padding-bottom: 6px; }
+}
+/* 開いたメニュー：ロゴ下の線は閉じたときと同じ位置に残し、文字はロゴの左端に揃える */
+@media (max-width: 1023px) {
+  .js .gnav.is-open { margin: -8px -16px 0; width: calc(100% + 32px); padding: 0 16px; border-top: 1px solid var(--line); }
+  .gnav a { padding-left: 0; padding-right: 0; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .js .gnav.is-open { margin-left: -32px; margin-right: -32px; width: calc(100% + 64px); padding: 0 32px; }
 }
