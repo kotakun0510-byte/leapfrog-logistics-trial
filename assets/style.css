@@ -390,3 +390,6 @@ p, li, dd, dt, h1, h2, h3, a, span, summary { text-wrap: pretty; }
 @media (min-width: 1024px) {
   .hero.wrap .hero-btns .btn { flex: 1 1 0; padding-left: 16px; padding-right: 16px; }
 }
+/* 選ばれる理由：本文の行数が違ってもリンクの高さを揃える */
+.reasons li { display: flex; flex-direction: column; }
+.reasons .text-link { margin-top: auto; align-self: flex-start; }
